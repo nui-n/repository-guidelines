@@ -26,19 +26,19 @@
 - `$` - Documentation
 - `>` - Commands / Workflow
 
-##### Specifier（Auxiliary Symbol）
+##### Specifier (Auxiliary Symbols)
 
 ###### Action
 
-- `+` - Addition (including initial commit)
-- `*` - Modification
-- `^` - Quality improvement
+- `+` - Addition (including initial commits)
+- `*` - Improvement (fixes to existing issues or improvements to functionality)
+- `^` - Quality improvement (improvements to code representation or file structure)
 - `-` - Removal
 
 ###### Modifier
 
 - `?` - Experimental implementation
-- `!` - Breaking change
+- `!` - Breaking change (affecting external usage)
 
 #### Separator
 
@@ -49,7 +49,8 @@
 #### Subject
 
 - Up to 50 characters
-- Lowercase
+- Lowercase by default
+- Preserve the official capitalization of proper nouns, product names, and technical terms
 - No period
 
 #### Description
@@ -60,14 +61,14 @@
 
 ```ini
 $+: add `README.md` # docs
-+!: add arithmetic operations # feat
-*: fix to prevent division by 0 # fix
-+!: add linear functions # feat
++: add arithmetic operations # feat
+*: prevent division by 0 # fix
++: add linear functions # feat
 *!: add a y-intercept to a linear function # fix
 *: set default intercept # fix
 +?: add memory feature # feat (experimental)
 ^: replace `if` with `switch` for arithmetic # refactor
-^!: split into modules # refactor
+^: split files # refactor
 =*: fix comment typo # style
 >+: add `-minify` option # build
 >+: add caching # ci
