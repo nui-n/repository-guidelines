@@ -26,13 +26,13 @@
 - `$` - Documentation
 - `>` - Commands / Workflow
 
-##### Specifier（Auxiliary Symbol）
+##### Specifier (Auxiliary Symbols)
 
 ###### Action
 
-- `+` - Addition (including initial commit)
 - `*` - Modification
 - `^` - Quality improvement
+- `+` - Addition (including initial commits)
 - `-` - Removal
 
 ###### Modifier

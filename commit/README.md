@@ -26,7 +26,7 @@
 - `$` - ドキュメント
 - `>` - コマンド・ワークフロー関連
 
-##### Specifier（補助記号）
+##### Specifier (Auxiliary Symbols)
 
 ###### Action
 
